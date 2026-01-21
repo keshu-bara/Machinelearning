@@ -1,0 +1,4 @@
+Name:Keshav
+Age:21
+Accuracy:92.2
+is_Trained:True
